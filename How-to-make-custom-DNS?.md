@@ -48,7 +48,7 @@ for file in files; do
 done
 ```
 
-Build the images
+**Build the images**
 
 ```sh
 $> make build
@@ -62,7 +62,7 @@ $> make bitcoin
 
 This will create new seeds and start `bitcoind` docker container.
 
-Run the application
+**Run the application**
 
 ```sh
 $> make run
