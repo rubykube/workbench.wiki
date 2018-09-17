@@ -16,11 +16,19 @@ $> cd workbench
 $> make update
 ```
 
+**Expose ports**
+
+You need to expose `443` and `80` ports of workbench machine
+
+**Replace domain**
+
+Put `new_domain` variable equal to your domain and run bash script
+
 ```sh
 #!/bin/bash
 
 old_domain="wb.local"
-new_domai="your.domain"
+new_domain="your.domain"
 
 files=(
     "compose/proxy.yaml"
@@ -36,7 +44,7 @@ files=(
 )
 
 for file in files; do
-    sed -i "s/${old_domain}/${new_domainx}/g" ${file}
+    sed -i "s/${old_domain}/${new_domain}/g" ${file}
 done
 ```
 
