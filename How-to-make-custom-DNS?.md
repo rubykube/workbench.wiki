@@ -67,5 +67,3 @@ Run the application
 ```sh
 $> make run
 ```
-
-Now you have peatio up and running.
