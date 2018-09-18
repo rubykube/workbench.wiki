@@ -18,16 +18,18 @@ $> make update
 
 **Expose ports**
 
-You need to expose `443` and `80` ports of workbench machine
+Expose following ports of workbench machine:
+- 443
+- 80
 
 **Replace domain**
 
-Put `new_domain` variable equal to your domain and run bash script
+Put `$new_domain` variable equal to your domain and run bash script:
 
 ```sh
 #!/bin/bash
 
-old_domain="wb.local"
+old_domain="wb.local" 
 new_domain="your.domain"
 
 files=(
@@ -48,19 +50,11 @@ for file in files; do
 done
 ```
 
-**Build the images**
+**Build images**
 
 ```sh
 $> make build
 ```
-
-**Optional:** Enable bitcoin
-
-```sh
-$> make bitcoin
-```
-
-This will create new seeds and start `bitcoind` docker container.
 
 **Run the application**
 
