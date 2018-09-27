@@ -1,27 +1,35 @@
 # Workbench on Google Cloud Platform
 
-This tutorial requires base experience with Google Cloud Platform. 
-You need to have Google Cloud Project.
+**Requirements**:
+- Experience with Google Cloud Platform.
+- Google Cloud Project.
 
-## Virtual machine with Workbench
+## Create virtual machine
 
-**[Install docker](https://docs.docker.com/install/linux/docker-ce/debian/)**
+
+
+## Create DNS record
+
+Create A record and point it to IP of your workbench machine.
+
+## Install workbench
+
+**Install docker**
 
 ```sh
 $> curl -fsSL get.docker.com | sh
 $> groupadd docker
 ```
 
-**[Install docker-compose](https://docs.docker.com/compose/install/#install-compose)**
+**Install docker-compose**
 
 ```sh
 $> curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 ```
 
-**Install rbenv**
+**Install ruby**
 
 ```sh
-cd ~
 git clone git://github.com/sstephenson/rbenv.git .rbenv
 git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 
@@ -39,7 +47,7 @@ gem install bundler
 rbenv rehash
 ```
 
-**Create workbench user**
+**Create user**
 
 ```sh
 $> useradd --create-home -g users -G docker --shell /bin/bash workbench
