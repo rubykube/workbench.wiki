@@ -5,20 +5,20 @@ You need to have Google Cloud Project.
 
 ## Virtual machine with Workbench
 
-1. [Install docker](https://docs.docker.com/install/linux/docker-ce/debian/)
+**[Install docker](https://docs.docker.com/install/linux/docker-ce/debian/)**
 
 ```sh
 $> curl -fsSL get.docker.com | sh
 $> groupadd docker
 ```
 
-2. [Install docker-compose](https://docs.docker.com/compose/install/#install-compose)
+**[Install docker-compose](https://docs.docker.com/compose/install/#install-compose)**
 
 ```sh
 $> curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 ```
 
-3. [Install rbenv]()
+**Install rbenv**
 
 ```sh
 cd ~
@@ -39,28 +39,61 @@ gem install bundler
 rbenv rehash
 ```
 
-4. Create workbench user
+**Create workbench user**
 
 ```sh
 $> useradd --create-home -g users -G docker --shell /bin/bash workbench
 $> su workbench
 ```
 
-4. Download workbench
+**Download workbench**
 
 ```sh
 $> git clone --recursive https://www.github.com/rubykube/workbench.git && cd workbench
 ```
 
-5. Download submodules
+**Download submodules**
 
 ```sh
 $> make update
 ```
 
-Build docker images
+**Replace domain**
 
+Put `$new_domain` variable equal to your domain and run bash script:
+
+```sh
+#!/bin/bash
+
+old_domain="wb.local" 
+new_domain="your.domain"
+
+files=(
+    "compose/proxy.yaml"
+    "compose/backend.yaml"
+    "compose/app.yaml"
+    "config/trading-ui.env"
+    "compose/cryptonodes.yaml"
+    "config/integration/fixtures/barong.json"
+    "config/integration/fixtures/peatio.json"
+    "config/peatio.env"
+    "config/barong/seeds.yml"
+    "config/toolbox.yaml"
+)
+
+for file in files; do
+    sed -i "s/${old_domain}/${new_domain}/g" ${file}
+done
 ```
+
+**Build images**
+
+```sh
 $> make build
 ```
 
+**Run the application**
+
+```sh
+$> make run
+```
