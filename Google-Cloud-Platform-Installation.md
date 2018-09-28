@@ -8,33 +8,33 @@
 
 - Open Google Cloud Console.
 
-- In the left sidebar find **Compute Engine -> VM instances**.
+- On the left sidebar find **Compute Engine -> VM instances**.
 
-- On the top of the page click **CREATE INSTANCE**.
+- At the top of the page click **CREATE INSTANCE**.
 
-- Change name of instance from *instance-1* to better name.
+- Change name of the instance from *instance-1* to a better name.
 
-- Choose **region** and **zone**, that best fit your needs.
+- Choose **region** and **zone**, that fits your needs best.
 
 - Select machine type, recommended is **n1-standart-8**, required is **n1-standart-4**. 
 
-- Increase size of boot disk, recommended size is **60GB**, required is **45GB**. 
+- Increase size of the boot disk, recommended size is **60GB**, required is **45GB**. 
 
 - Don't change default OS image: *Debian GNU/Linux 9 (stretch)*.
 
-- Turn on two checkboxes under **Firewall** section.
+- Check two checkboxes under the **Firewall** section.
   - [x] Allow HTTP traffic
   - [x] Allow HTTPS traffic
 
-- **Double check** your settings before creation. 
+- **Double check** your settings before creating. 
 
 ![Settings before VM Creation]( https://drive.google.com/uc?id=1LSltmIDtLqKxmkCZp02OHZeM7_cv0YTV)
 
-- Click **Create** button in the bottom of the page.
+- Click **Create** button at the bottom of the page.
 
 ## Post creation steps
 
-Here is created vm, in the green rectangle you will find public IP of your virtual machine. 
+Here is your created vm. In the green rectangle you will find public IP of your virtual machine. 
 
 ![Compute Engine Page After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
 
@@ -50,7 +50,7 @@ Here is created vm, in the green rectangle you will find public IP of your virtu
 $> gcloud compute --project <project-id> ssh --zone <vm-zone> <vm-name>
 ```
 
-**Login to root user**
+**Login as root user**
 
 ```sh
 $> sudo -i
@@ -125,7 +125,7 @@ $> bundle install
 
 **Replace domain**
 
-Put `$new_domain` variable equal to your domain and run bash script:
+Set `$new_domain` variable equal to your domain and run bash script:
 
 ```sh
 #!/bin/bash
