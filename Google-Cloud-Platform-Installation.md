@@ -46,48 +46,63 @@ Here is created vm, in the green rectangle you will find public IP of your virtu
 
 **SSH to the created virtual machine**
 
+```sh
+$> gcloud compute --project <project-id> ssh --zone <vm-zone> <vm-name>
 ```
-gcloud compute --project <project-id> ssh --zone <vm-zone> <vm-name>
+
+**Go to root user**
+
+```sh
+$> sudo -i
 ```
 
 **Install docker**
 
 ```sh
 $> curl -fsSL get.docker.com | sh
-$> groupadd docker
 ```
 
 **Install docker-compose**
 
 ```sh
 $> curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+$> chmod +x /usr/local/bin/docker-compose
 ```
 
-**Install ruby**
+**Install dependencies**
 
 ```sh
-git clone git://github.com/sstephenson/rbenv.git .rbenv
-git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-
-echo 'export PATH="$HOME/.rbenv/bin:$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bash_profile
-echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
-
-source ~/.bash_profile
-
-rbenv install -v 2.5.1
-rbenv global 2.5.1
-
-echo "gem: --no-document" > ~/.gemrc
-
-gem install bundler
-rbenv rehash
+$> apt-get update -y
+$> apt-get install -y git autoconf bison build-essential libssl-dev \
+                           libyaml-dev libreadline6-dev zlib1g-dev \
+                           libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
 ```
 
 **Create user**
 
 ```sh
 $> useradd --create-home -g users -G docker --shell /bin/bash workbench
-$> su workbench
+$> su workbench 
+$> cd $HOME
+```
+
+**Install rbenv and ruby**
+
+```sh
+$> git clone git://github.com/sstephenson/rbenv.git .rbenv
+$> git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+
+$> echo 'export PATH="$HOME/.rbenv/bin:$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bash_profile
+$> echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+
+$> source ~/.bash_profile
+
+$> rbenv install -v 2.5.1
+$> rbenv global 2.5.1
+
+$> echo "gem: --no-document" > ~/.gemrc
+
+$> gem install bundler
 ```
 
 **Download workbench**
@@ -100,6 +115,12 @@ $> git clone --recursive https://www.github.com/rubykube/workbench.git && cd wor
 
 ```sh
 $> make update
+```
+
+**Download workbench dependencies**
+
+```sh
+$> bundle install
 ```
 
 **Replace domain**
