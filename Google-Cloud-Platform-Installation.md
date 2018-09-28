@@ -4,15 +4,43 @@
 - Experience with Google Cloud Platform.
 - Google Cloud Project.
 
-## Create virtual machine
+## Create Virtual Machine
 
+- Open Google Cloud Console.
 
+- In the left sidebar find **Compute Engine -> VM instances**
+
+- On the top of the page click **CREATE INSTANCE**
+
+- Change name of instance from *instance-1* to better name.
+
+- Choose **region** and **zone**, that best fit your needs.
+
+- Select machine type, recommended is **n1-standart-8**, required is **n1-standart-4**. 
+
+- Increase size of boot disk, recommended size is **60GB**, required is **45GB**. 
+
+- Don't change default OS image: *Debian GNU/Linux 9 (stretch)*.
+
+- Turn on two checkboxes under **Firewall** section.
+  - [x] Allow HTTP traffic
+  - [x] Allow HTTPS traffic
+
+- Click **Create** button in the bottom of the page.
+
+![Compute Engine Page After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
 
 ## Create DNS record
 
 Create A record and point it to IP of your workbench machine.
 
 ## Install workbench
+
+**SSH to the created virtual machine**
+
+```
+gcloud compute --project <project-id> ssh --zone <vm-zone> <vm-name>
+```
 
 **Install docker**
 
