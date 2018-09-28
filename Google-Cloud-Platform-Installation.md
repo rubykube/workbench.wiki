@@ -26,13 +26,21 @@
   - [x] Allow HTTP traffic
   - [x] Allow HTTPS traffic
 
+- **Double check** your setting before creation. 
+
+![Settings before VM Creation]( https://drive.google.com/uc?id=1LSltmIDtLqKxmkCZp02OHZeM7_cv0YTV)
+
 - Click **Create** button in the bottom of the page.
+
+## Post Creation Steps
+
+Here is created vm, in the green rectangle you will find public IP of your virtual machine. 
 
 ![Compute Engine Page After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
 
-## Create DNS record
+- Create **A record** and point it to public IP of your workbench machine.
 
-Create A record and point it to IP of your workbench machine.
+![DNS Records](https://drive.google.com/uc?id=1ljRxohuj9l2lxmZmmIZQm6cZCV4Fa7iX)
 
 ## Install workbench
 
