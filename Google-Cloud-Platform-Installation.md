@@ -8,9 +8,9 @@
 
 - Open Google Cloud Console.
 
-- In the left sidebar find **Compute Engine -> VM instances**
+- In the left sidebar find **Compute Engine -> VM instances**.
 
-- On the top of the page click **CREATE INSTANCE**
+- On the top of the page click **CREATE INSTANCE**.
 
 - Change name of instance from *instance-1* to better name.
 
@@ -26,13 +26,13 @@
   - [x] Allow HTTP traffic
   - [x] Allow HTTPS traffic
 
-- **Double check** your setting before creation. 
+- **Double check** your settings before creation. 
 
 ![Settings before VM Creation]( https://drive.google.com/uc?id=1LSltmIDtLqKxmkCZp02OHZeM7_cv0YTV)
 
 - Click **Create** button in the bottom of the page.
 
-## Post Creation Steps
+## Post creation steps
 
 Here is created vm, in the green rectangle you will find public IP of your virtual machine. 
 
@@ -50,7 +50,7 @@ Here is created vm, in the green rectangle you will find public IP of your virtu
 $> gcloud compute --project <project-id> ssh --zone <vm-zone> <vm-name>
 ```
 
-**Go to root user**
+**Login to root user**
 
 ```sh
 $> sudo -i
