@@ -2,7 +2,7 @@
 
 **Requirements**:
 - Experience with DigitalOcean.
-- Google Cloud Project.
+- DigitalOcean Project.
 
 ## Create Virtual Machine
 
