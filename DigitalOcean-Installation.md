@@ -12,6 +12,8 @@
 
 - Choose **Debian 9.5 x64** image
 
+![DigitalOcean After Creation](https://drive.google.com/uc?id=1zy42l1zcnppgQqo4tDHzEN0Tjs8neACV)
+
 - Choose size of machine, recommended is **16 GB 6 vCPUs**, required is **8 GB 4 vCPUs**.
 
 - Choose a **datacenter region**, that fits your needs best.
@@ -27,6 +29,7 @@
 ## Post creation steps
 
 Here is your created vm. In the green rectangle you will find public IP of your virtual machine. 
+
 
 ![DigitalOcean After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
 
