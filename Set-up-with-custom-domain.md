@@ -61,3 +61,14 @@ $> make build
 ```sh
 $> make run
 ```
+
+**Post installation**
+
+After deployment, height of blockchains should be updated to start receiving deposits.
+
+Go to **Blockchains** Tab in Peatio Admin Panel and update height.
+
+Best way to find current blockchains height:
+
+1. [Ethereum Rinkeby Blockchain Explorer](https://rinkeby.etherscan.io)
+2. [Bitcoin Testnet Blockchain Explorer](https://testnet.blockchain.info)
