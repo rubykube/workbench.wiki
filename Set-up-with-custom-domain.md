@@ -62,11 +62,11 @@ $> make build
 $> make run
 ```
 
-**Post installation**
+## Post installation
 
 After deployment, height of blockchains should be updated to start receiving deposits.
 
-Go to **Blockchains** Tab in Peatio Admin Panel and update height.
+Go to **Blockchains** Tab in Peatio Admin Panel and update height
 
 Best way to find current blockchains height:
 
