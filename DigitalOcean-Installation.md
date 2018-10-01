@@ -12,13 +12,23 @@
 
 - Choose **Debian 9.5 x64** image
 
-![DigitalOcean After Creation](https://drive.google.com/uc?id=1zy42l1zcnppgQqo4tDHzEN0Tjs8neACV)
+![DigitalOcean Image](https://drive.google.com/uc?id=1zy42l1zcnppgQqo4tDHzEN0Tjs8neACV)
 
 - Choose size of machine, recommended is **16 GB 6 vCPUs**, required is **8 GB 4 vCPUs**.
 
+![DigitalOcean Size Of Machine](https://drive.google.com/uc?id=1_kTMwfd7s5qpOa1GMA67Ci8ZOTSjb7qG)
+
+- Add **SSH Key** to droplet.
+
+![DigitalOcean SSH Key](https://drive.google.com/open?id=1YGaJoKnEfPF2sfD9tAG24IWvWQWxAysX)
+
 - Choose a **datacenter region**, that fits your needs best.
 
+![DigitalOcean Datacenter Region](https://drive.google.com/uc?id=1McrUUrw4Az8W_5olHzWoZpf0m1pFHD5P)
+
 - Type name of workbench machine, for example **workbench-vm**.
+
+![DigitalOcean Name Of Machine](https://drive.google.com/uc?id=1P3o_WN1_0NpPJV5fIlEr68t_Jp4PYKbC)
 
 - **Double check** your settings before creating.
 
@@ -29,7 +39,6 @@
 ## Post creation steps
 
 Here is your created vm. In the green rectangle you will find public IP of your virtual machine. 
-
 
 ![DigitalOcean After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
 
