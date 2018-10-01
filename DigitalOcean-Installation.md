@@ -6,59 +6,46 @@
 
 ## Create Virtual Machine
 
-- Open Google Cloud Console.
+- At the top of the page click **Create**.
 
-- On the left sidebar find **Compute Engine -> VM instances**.
+- Choose **Droplets**.
 
-- At the top of the page click **CREATE INSTANCE**.
+- Choose **Debian 9.5 x64** image
 
-- Change name of the instance from *instance-1* to a better name.
+- Choose size of machine, recommended is **16 GB 6 vCPUs**, required is **8 GB 4 vCPUs**.
 
-- Choose **region** and **zone**, that fits your needs best.
+- Choose a **datacenter region**, that fits your needs best.
 
-- Select machine type, recommended is **n1-standart-8**, required is **n1-standart-4**. 
+- Type name of workbench machine, for example **workbench-vm**.
 
-- Increase size of the boot disk, recommended size is **60GB**, required is **45GB**. 
-
-- Don't change default OS image: *Debian GNU/Linux 9 (stretch)*.
-
-- Check two checkboxes under the **Firewall** section.
-  - [x] Allow HTTP traffic
-  - [x] Allow HTTPS traffic
-
-- **Double check** your settings before creating. 
-
-![Settings before VM Creation]( https://drive.google.com/uc?id=1LSltmIDtLqKxmkCZp02OHZeM7_cv0YTV)
+- **Double check** your settings before creating.
 
 - Click **Create** button at the bottom of the page.
+
+## Create firewall
 
 ## Post creation steps
 
 Here is your created vm. In the green rectangle you will find public IP of your virtual machine. 
 
-![Compute Engine Page After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
+![DigitalOcean After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
 
 - Create **A record** and point it to public IP of your workbench machine.
-
-![DNS Records](https://drive.google.com/uc?id=1ljRxohuj9l2lxmZmmIZQm6cZCV4Fa7iX)
 
 ## Install workbench
 
 **SSH to the created virtual machine**
 
-```sh
-$> gcloud compute --project <project-id> ssh --zone <vm-zone> <vm-name>
-```
-
-**Login as root user**
+Here is public IP of newly created machine.
 
 ```sh
-$> sudo -i
+$> ssh root@<public-ip>
 ```
 
 **Install docker**
 
 ```sh
+$> apt-get update -y && aptitude install curl
 $> curl -fsSL get.docker.com | sh
 ```
 
