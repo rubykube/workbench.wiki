@@ -20,7 +20,7 @@
 
 - Add **SSH Key** to droplet.
 
-![DigitalOcean SSH Key](https://drive.google.com/open?id=1YGaJoKnEfPF2sfD9tAG24IWvWQWxAysX)
+![DigitalOcean SSH Key](https://drive.google.com/uc?id=1YGaJoKnEfPF2sfD9tAG24IWvWQWxAysX)
 
 - Choose a **datacenter region**, that fits your needs best.
 
