@@ -36,19 +36,21 @@
 
 ## Create firewall
 
-## Post creation steps
+- In the green rectangle you will find **public IP address** of your droplet. 
 
-Here is your created vm. In the green rectangle you will find public IP of your virtual machine. 
+![DigitalOcean Name Of Machine](https://drive.google.com/uc?id=19NePc0_cBG_aX5tevpM2a78cfNYvuKYy)
 
-![DigitalOcean After Creation](https://drive.google.com/uc?id=1rb3ojpPW--EqGpWXdAJBQOw4D4Ssov5l)
+- Open **Cloud Firewalls**.
 
-- Create **A record** and point it to public IP of your workbench machine.
+![DigitalOcean](https://drive.google.com/uc?id=1_A2GuJz8NbEvCljrmz_OPPch7fieypqW)
+
+- Click **Create Firewall** to add new firewall.
+
+![DigitalOcean](https://drive.google.com/uc?id=1pUbXOme6tQKVwUOQum4J8PMNexiMA1Gj)
 
 ## Install workbench
 
 **SSH to the created virtual machine**
-
-Here is public IP of newly created machine.
 
 ```sh
 $> ssh root@<public-ip>
